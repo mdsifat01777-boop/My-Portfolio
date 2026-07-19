@@ -47,8 +47,8 @@ create policy "Authenticated can read resume clicks" on resume_clicks
 
 -- ---------- site_content: new settings (defaults keep current behavior) ----------
 insert into site_content (key, value) values
-    ('seo_title', 'Tanjil'),
-    ('seo_description', 'Frontend Developer and Fiverr Level 2 Seller — portfolio of Ehsanul Karim Tanjil.'),
+    ('seo_title', 'Md. Sifat'),
+    ('seo_description', 'Computer Engineering student — portfolio of Md. Sifat. Projects in web development, IoT, and cybersecurity.'),
     ('favicon_url', ''),
     ('logo_url', ''),
     ('maintenance_mode', 'false'),

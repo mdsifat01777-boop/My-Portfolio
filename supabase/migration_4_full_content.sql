@@ -22,29 +22,29 @@ create policy "Authenticated can manage site content" on site_content
     for all using (auth.role() = 'authenticated') with check (auth.role() = 'authenticated');
 
 insert into site_content (key, value) values
-    ('hero_badge', 'Available for hire'),
-    ('hero_heading', 'Building Fast, Reliable'),
-    ('hero_heading_highlight', 'Web Experiences.'),
-    ('hero_bio', 'Frontend Developer specializing in modern web and mobile applications, and a Fiverr Level 2 Seller providing professional Telegram moderation and community management. I use an AI-assisted workflow — Claude, ChatGPT, and Cursor — to build and ship faster.'),
-    ('hero_button_text', 'Download Resume'),
-    ('primary_cta_link', 'https://www.fiverr.com/rafikhand1'),
+    ('hero_badge', 'Computer Engineering Student'),
+    ('hero_heading', 'Hi, I''m'),
+    ('hero_heading_highlight', 'Md. Sifat'),
+    ('hero_bio', 'Motivated Computer Engineering student with hands-on experience in software development, IoT, and cybersecurity. Passionate about building practical applications that solve real-world problems.'),
+    ('hero_button_text', 'See Resume'),
+    ('primary_cta_link', 'https://github.com/mdsifat01777-boop'),
     ('resume_url', ''),
     ('hire_button_image_url', ''),
     ('about_eyebrow', 'About'),
     ('about_heading', 'Who I Am'),
-    ('about_text', 'I''m Ehsanul Karim Tanjil, a Computer Science & Engineering student at BUBT and a Fiverr Level 2 Seller with 65+ reviews and a 4.9★ rating. I build fast, reliable web experiences using an AI-assisted workflow, and manage Telegram communities with a focus on safety and engagement.'),
+    ('about_text', 'I am a Computer Engineering student at BUBT (expected graduation 2027) with a deep passion for full-stack web development, cybersecurity, and IoT. I''m a fast learner who loves tackling real-world challenges through code and hardware projects.'),
     ('work_heading', 'My Work'),
     ('skills_eyebrow', 'Skills'),
     ('skills_heading', 'Tools & Technologies I'),
     ('skills_heading_highlight', 'Use'),
     ('experience_heading', 'Experience'),
     ('education_heading', 'Education'),
-    ('testimonials_heading', 'What Clients Say'),
+    ('testimonials_heading', 'What People Say'),
     ('contact_heading', 'Get In Touch'),
-    ('contact_text', 'Have a project in mind or need a Telegram community managed? Send an email — I read every message.'),
-    ('contact_email', 'ehsanultanjil@gmail.com'),
-    ('footer_name', 'Tanjil'),
-    ('footer_copyright', '© 2026 Ehsanul Karim Tanjil.')
+    ('contact_text', 'Have a project or collaboration in mind? Send an email — I read every message.'),
+    ('contact_email', 'mdsifatmahmud01777@gmail.com'),
+    ('footer_name', 'Sifat'),
+    ('footer_copyright', '© 2026 Md. Sifat.')
 on conflict (key) do nothing;
 
 -- ---------- resume file storage (uploaded from admin.html Site Text form) ----------
@@ -92,9 +92,10 @@ create policy "Authenticated can manage social links" on social_links
     for all using (auth.role() = 'authenticated') with check (auth.role() = 'authenticated');
 
 insert into social_links (label, url, sort_order) values
-    ('GitHub', '#', 1),
-    ('LinkedIn', '#', 2),
-    ('Fiverr', 'https://www.fiverr.com/rafikhand1', 3);
+    ('GitHub', 'https://github.com/mdsifat01777-boop', 1),
+    ('Facebook', 'https://www.facebook.com/share/1DAqN7Vrz1/', 2),
+    ('WhatsApp', 'https://wa.me/8801623584110', 3),
+    ('Instagram', 'https://www.instagram.com/sifat_zayan?igsh=MWMxcWVhenR3aXhpZA==', 4);
 
 -- ---------- experience: work history timeline ----------
 create table if not exists experience (

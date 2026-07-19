@@ -42,6 +42,6 @@ using (bucket_id = 'project-images' and auth.role() = 'authenticated');
 -- editable from admin.html just like everything else. Safe to run once;
 -- re-running will duplicate these rows, so only run this file one time.
 insert into projects (title, description, tag, section, link_url, sort_order) values
-    ('Moderation & Safety', 'Keeping Telegram communities safe, active, and spam-free with hands-on, responsive moderation.', '', 'community', 'https://www.fiverr.com/rafikhand1', 1),
-    ('Member Engagement', 'Growing engagement and retention through active, day-to-day community management.', '', 'community', 'https://www.fiverr.com/rafikhand1', 2),
-    ('Client Support', 'Fiverr Level 2 Seller with 65+ reviews and a 4.9★ rating for reliable, responsive service.', '', 'community', 'https://www.fiverr.com/rafikhand1', 3);
+    ('Open Source Contributions', 'Contributing to open source repositories and building tools that help other developers.', '', 'community', 'https://github.com/mdsifat01777-boop', 1),
+    ('Student Developer', 'Active Computer Engineering student at BUBT, collaborating on academic and personal software projects.', '', 'community', null, 2),
+    ('Cybersecurity Enthusiast', 'Studying and practicing ethical hacking concepts including SQL injection, XSS, CSRF, and Linux fundamentals.', '', 'community', null, 3);

@@ -44,26 +44,28 @@ create policy "Authenticated can manage skills" on skills
 
 -- Seed data matching what's currently hardcoded on the site.
 insert into projects (title, description, tag, sort_order) values
-    ('Project Title', 'Short project description goes here.', 'COMING SOON', 1),
-    ('Project Title', 'Short project description goes here.', 'COMING SOON', 2),
-    ('Project Title', 'Short project description goes here.', 'COMING SOON', 3);
+    ('University One-Stop Service App', 'All-in-one university platform with Blood Donation, Maintenance Reporting, Doctor Availability, Bus Schedule, and University News.', 'CAPSTONE', 1),
+    ('Smart IoT Rickshaw Monitoring', 'ESP32-based smart rickshaw prototype with speed monitoring, crash detection, and Blynk IoT connectivity.', 'IoT', 2),
+    ('Blood Donation Website', 'Web application connecting blood donors with recipients, featuring quick donor search and emergency requests.', 'WEB', 3),
+    ('Personal Portfolio Website', 'Responsive personal portfolio showcasing projects, skills, and contact information with a modern glassmorphism design.', 'WEB', 4);
 
 insert into skills (category, icon, name, sort_order) values
-    ('Development', 'code', 'Claude', 1),
-    ('Development', 'code', 'ChatGPT', 2),
-    ('Development', 'code', 'Cursor', 3),
-    ('Development', 'code', 'React.js', 4),
-    ('Development', 'code', 'Next.js', 5),
-    ('Development', 'code', 'TypeScript', 6),
-    ('Development', 'code', 'Tailwind CSS', 7),
-    ('Development', 'code', 'Node.js', 8),
-    ('Development', 'code', 'PostgreSQL', 9),
-    ('Development', 'code', 'Git & GitHub', 10),
-    ('Design', 'palette', 'Figma', 1),
-    ('Design', 'palette', 'Adobe Photoshop', 2),
-    ('Design', 'palette', 'UI/UX Design', 3),
-    ('Video Editing', 'movie', 'Premiere Pro', 1),
-    ('Video Editing', 'movie', 'After Effects', 2),
-    ('Community & Client Work', 'groups', 'Telegram Moderation', 1),
-    ('Community & Client Work', 'groups', 'Community Management', 2),
-    ('Community & Client Work', 'groups', 'Fiverr Freelancing', 3);
+    ('Programming', 'code', 'C++', 1),
+    ('Programming', 'code', 'Java', 2),
+    ('Programming', 'code', 'Python', 3),
+    ('Programming', 'code', 'HTML', 4),
+    ('Programming', 'code', 'CSS', 5),
+    ('Programming', 'code', 'JavaScript', 6),
+    ('Web Development', 'web', 'HTML5', 1),
+    ('Web Development', 'web', 'CSS3', 2),
+    ('Web Development', 'web', 'JavaScript', 3),
+    ('Web Development', 'web', 'Responsive Design', 4),
+    ('Web Development', 'web', 'MySQL', 5),
+    ('IoT & Embedded', 'memory', 'ESP32', 1),
+    ('IoT & Embedded', 'memory', 'Arduino IDE', 2),
+    ('IoT & Embedded', 'memory', 'Blynk IoT', 3),
+    ('IoT & Embedded', 'memory', 'Sensors & Actuators', 4),
+    ('Cybersecurity', 'security', 'SQL Injection', 1),
+    ('Cybersecurity', 'security', 'XSS', 2),
+    ('Cybersecurity', 'security', 'CSRF', 3),
+    ('Cybersecurity', 'security', 'Linux Fundamentals', 4);

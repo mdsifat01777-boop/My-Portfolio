@@ -3,22 +3,23 @@
     // the public site looking correct (matches what was previously hardcoded)
     // instead of showing an empty section.
     const FALLBACK_ENGINEERING = [
-        { title: 'Project Title', description: 'Short project description goes here.', tag: 'COMING SOON', link_url: null, image_url: null },
-        { title: 'Project Title', description: 'Short project description goes here.', tag: 'COMING SOON', link_url: null, image_url: null },
-        { title: 'Project Title', description: 'Short project description goes here.', tag: 'COMING SOON', link_url: null, image_url: null },
+        { title: 'University One-Stop Service App', description: 'All-in-one university platform with Blood Donation, Maintenance Reporting, Doctor Availability, Bus Schedule, and University News — improving communication between students and administration.', tag: 'CAPSTONE', link_url: null, image_url: null },
+        { title: 'Smart IoT Rickshaw Monitoring', description: 'ESP32-based smart rickshaw prototype with speed monitoring, crash detection, temperature monitoring, OLED display, and mobile connectivity via Blynk IoT.', tag: 'IoT', link_url: null, image_url: null },
+        { title: 'Blood Donation Website', description: 'Web application connecting blood donors with recipients, featuring quick donor search and emergency request functionality.', tag: 'WEB', link_url: null, image_url: null },
+        { title: 'Personal Portfolio Website', description: 'Responsive personal portfolio showcasing projects, skills, and contact information with a modern glassmorphism design.', tag: 'WEB', link_url: null, image_url: null },
     ];
 
     const FALLBACK_COMMUNITY = [
-        { title: 'Moderation & Safety', description: 'Keeping Telegram communities safe, active, and spam-free with hands-on, responsive moderation.', tag: '', link_url: 'https://www.fiverr.com/rafikhand1', image_url: null },
-        { title: 'Member Engagement', description: 'Growing engagement and retention through active, day-to-day community management.', tag: '', link_url: 'https://www.fiverr.com/rafikhand1', image_url: null },
-        { title: 'Client Support', description: 'Fiverr Level 2 Seller with 65+ reviews and a 4.9★ rating for reliable, responsive service.', tag: '', link_url: 'https://www.fiverr.com/rafikhand1', image_url: null },
+        { title: 'Open Source Contributions', description: 'Contributing to open source repositories and building tools that help other developers.', tag: '', link_url: 'https://github.com/mdsifat01777-boop', image_url: null },
+        { title: 'Student Developer', description: 'Active Computer Engineering student at BUBT, collaborating on academic and personal software projects.', tag: '', link_url: null, image_url: null },
+        { title: 'Cybersecurity Enthusiast', description: 'Studying and practicing ethical hacking concepts including SQL injection, XSS, CSRF, and Linux fundamentals.', tag: '', link_url: null, image_url: null },
     ];
 
     const FALLBACK_SKILLS = [
-        { category: 'Development', icon: 'code', names: ['Claude', 'ChatGPT', 'Cursor', 'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'PostgreSQL', 'Git & GitHub'] },
-        { category: 'Design', icon: 'palette', names: ['Figma', 'Adobe Photoshop', 'UI/UX Design'] },
-        { category: 'Video Editing', icon: 'movie', names: ['Premiere Pro', 'After Effects'] },
-        { category: 'Community & Client Work', icon: 'groups', names: ['Telegram Moderation', 'Community Management', 'Fiverr Freelancing'] },
+        { category: 'Programming', icon: 'code', names: ['C++', 'Java', 'Python', 'HTML', 'CSS', 'JavaScript'] },
+        { category: 'Web Development', icon: 'web', names: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'MySQL'] },
+        { category: 'IoT & Embedded', icon: 'memory', names: ['ESP32', 'Arduino IDE', 'Blynk IoT', 'Sensors & Actuators', 'OLED/LCD Displays', 'Motor Control'] },
+        { category: 'Cybersecurity', icon: 'security', names: ['SQL Injection', 'XSS', 'CSRF', 'Command Injection', 'XXE Basics', 'Linux Fundamentals'] },
     ];
 
     function escapeHtml(str) {
