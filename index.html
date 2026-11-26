@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Md. Sifat — Computer Engineering Student & Developer</title>
-    <meta name="description" content="Portfolio of Md. Sifat — Computer Engineering student at BUBT specializing in Software Development, IoT, and Cybersecurity.">
+    <meta name="description" content="Portfolio & Curriculum Vitae of Md. Sifat — Computer Science & Engineering student at BUBT specializing in Frontend Development, IoT, and Cybersecurity.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script src="assets/js/tailwind-config.js"></script>
@@ -16,10 +16,11 @@
 </head>
 <body class="text-on-surface overflow-x-hidden bg-background font-body-md selection:bg-cyan-500/30 selection:text-cyan-200">
 
-    <!-- Preloader -->
+    <!-- Preloader with "Welcome" -->
     <div class="preloader" id="preloader">
         <div class="preloader-words">
-            <span class="preloader-word">Md. Sifat</span>
+            <span class="preloader-word">Welcome</span>
+            <span class="preloader-subtitle">Md. Sifat • Portfolio &amp; CV</span>
         </div>
     </div>
 
@@ -28,14 +29,14 @@
     <div class="ambient-glow" style="--x: 50%; --y: 50%;"></div>
 
     <!-- Floating Top Navigation Bar -->
-    <nav class="fixed top-0 left-0 right-0 z-50 flex items-center px-3 sm:px-6 py-2 gap-2 mt-4 sm:mt-6 mx-auto max-w-fit liquid-glass-refractive rounded-full shadow-2xl">
-        <div class="flex gap-0.5 sm:gap-4 items-center px-1 sm:px-3 relative z-10" id="nav-links">
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#home">Home</a>
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#about">About</a>
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#work">Work</a>
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#skills">Skills</a>
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#resume">Resume</a>
-            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3.5 py-1.5 rounded-full transition-all duration-300 font-medium" href="#contact">Contact</a>
+    <nav class="fixed top-0 left-0 right-0 z-50 flex items-center px-3 sm:px-6 py-2 gap-2 mt-4 sm:mt-5 mx-auto max-w-fit liquid-glass-refractive rounded-full shadow-2xl">
+        <div class="flex gap-0.5 sm:gap-3.5 items-center px-1 sm:px-3 relative z-10" id="nav-links">
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#home">Home</a>
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#about">About</a>
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#work">Projects</a>
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#cv">CV</a>
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#skills">Skills</a>
+            <a class="text-[12px] sm:text-sm text-slate-300 hover:text-cyan-300 px-2.5 sm:px-3 py-1.5 rounded-full transition-all duration-300 font-medium" href="#contact">Contact</a>
         </div>
         <a id="nav-hire-link" href="#contact"
             class="inline-flex items-center gap-1.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white text-[12px] sm:text-sm px-3.5 sm:px-5 py-1.5 sm:py-2 font-bold bounce-feedback transition-all hover:brightness-110 shadow-[0_0_15px_rgba(0,240,255,0.3)] relative z-10 rounded-full whitespace-nowrap">
@@ -46,11 +47,11 @@
     </nav>
 
     <!-- Main Container -->
-    <main class="relative pt-32 sm:pt-40 px-4 sm:px-8 space-y-20 sm:space-y-28 lg:space-y-36 max-w-7xl mx-auto mb-20 sm:mb-32">
+    <main class="relative pt-32 sm:pt-40 px-4 sm:px-8 space-y-24 sm:space-y-32 max-w-7xl mx-auto mb-20 sm:mb-32">
 
         <!-- Hero Section -->
-        <section class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center min-h-[65vh]" id="home">
-            <div class="space-y-6">
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center min-h-[70vh]" id="home">
+            <div class="space-y-6 lg:col-span-7">
                 <div id="hero-badge" class="inline-flex items-center gap-2 px-4 py-1.5 liquid-glass-refractive text-cyan-300 font-label-md text-xs tracking-wider rounded-full border border-cyan-400/30">
                     <span class="relative flex h-2 w-2">
                         <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -58,31 +59,55 @@
                     </span>
                     <span id="hero-badge-text">Available for hire &amp; collaboration</span>
                 </div>
-                <h1 class="font-headline-xl text-4xl sm:text-6xl lg:text-7xl leading-tight font-extrabold text-slate-100 tracking-tight">
-                    <span id="hero-heading">Hi, I'm</span> <span id="hero-heading-highlight" class="text-gradient-cyan">Md. Sifat</span>
-                </h1>
+
+                <div class="space-y-2">
+                    <h1 class="font-headline-xl text-4xl sm:text-6xl lg:text-7xl leading-tight font-extrabold text-slate-100 tracking-tight">
+                        <span id="hero-heading">Hi, I'm</span> <span id="hero-heading-highlight" class="text-gradient-cyan">Md. Sifat</span>
+                    </h1>
+                    <p class="font-mono text-xs sm:text-sm text-cyan-400 font-medium tracking-wide">
+                        &gt; Computer Engineering Student &bull; Frontend Developer &bull; IoT &amp; Security
+                    </p>
+                </div>
+
                 <p id="hero-bio" class="text-base sm:text-lg text-slate-300 max-w-xl leading-relaxed font-light">
-                    Motivated Computer Engineering student with hands-on experience in software development, IoT, and cybersecurity. Passionate about building practical applications that solve real-world problems.
+                    Motivated Computer Science &amp; Engineering student with hands-on experience in frontend development, IoT, cybersecurity, and community management. Passionate about building practical applications and technology solutions that solve real-world problems.
                 </p>
+
                 <div class="flex flex-wrap items-center gap-4 pt-2">
-                    <a id="hero-resume-link" href="#resume" class="px-7 py-3.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold flex items-center gap-2.5 bounce-feedback rounded-full shadow-[0_0_25px_rgba(0,240,255,0.35)] hover:brightness-110 transition-all text-sm sm:text-base">
-                        <span id="hero-button-text">See Resume</span>
-                        <span class="material-symbols-outlined text-lg">arrow_downward</span>
+                    <a id="hero-resume-link" href="#cv" class="px-7 py-3.5 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold flex items-center gap-2.5 bounce-feedback rounded-full shadow-[0_0_25px_rgba(0,240,255,0.35)] hover:brightness-110 transition-all text-sm sm:text-base">
+                        <span id="hero-button-text">Curriculum Vitae</span>
+                        <span class="material-symbols-outlined text-lg">description</span>
                     </a>
-                    <a id="hero-cta-link" href="https://github.com/mdsifat01777-boop" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 liquid-glass-refractive liquid-glass-interactive flex items-center gap-2.5 bounce-feedback rounded-full text-slate-200 hover:text-cyan-300 text-sm sm:text-base" aria-label="View GitHub profile">
+                    <a href="cv.html" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 liquid-glass-refractive liquid-glass-interactive flex items-center gap-2 bounce-feedback rounded-full text-slate-200 hover:text-cyan-300 text-sm sm:text-base border border-cyan-400/30" title="Open Printable A4 CV">
+                        <span class="material-symbols-outlined text-base text-cyan-400">print</span>
+                        <span class="font-medium">Print CV</span>
+                    </a>
+                    <a id="hero-cta-link" href="https://github.com/mdsifat01777-boop" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 liquid-glass-refractive liquid-glass-interactive flex items-center gap-2 bounce-feedback rounded-full text-slate-300 hover:text-cyan-300 text-sm sm:text-base" aria-label="View GitHub profile">
                         <i class="fa-brands fa-github text-lg"></i>
                         <span class="font-medium">GitHub</span>
                     </a>
                 </div>
             </div>
-            <div class="group flex flex-col lg:flex-row items-center gap-6 mx-auto lg:mx-0">
-                <div class="relative max-w-[260px] sm:max-w-[340px] md:max-w-[380px] w-full">
-                    <div id="hero-glow" class="absolute -inset-6 bg-gradient-to-tr from-cyan-500/25 via-blue-500/20 to-indigo-500/25 blur-3xl rounded-full transition-opacity group-hover:opacity-80 opacity-50"></div>
-                    <div class="relative aspect-square overflow-hidden liquid-glass-refractive p-2.5 transform rotate-1 group-hover:rotate-0 transition-all duration-500 rounded-5xl border border-white/15 shadow-2xl">
-                        <img id="hero-photo-img" src="assets/images/myprofile.png" alt="Md. Sifat" class="w-full h-full object-cover rounded-[32px]">
+
+            <!-- Hero Portrait Frame -->
+            <div class="lg:col-span-5 flex flex-col items-center justify-center relative">
+                <div class="relative max-w-[280px] sm:max-w-[340px] md:max-w-[370px] w-full">
+                    <!-- Dual Ambient Halo -->
+                    <div id="hero-glow" class="absolute -inset-6 bg-gradient-to-tr from-cyan-500/30 via-sky-500/20 to-purple-500/30 blur-3xl rounded-full opacity-60"></div>
+                    
+                    <!-- Portrait Glass Card -->
+                    <div class="relative aspect-square overflow-hidden liquid-glass-refractive p-3 rounded-5xl border border-white/20 shadow-2xl group">
+                        <img id="hero-photo-img" src="assets/images/myprofile.png" alt="Md. Sifat" class="w-full h-full object-cover rounded-[30px] filter contrast-105 group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-5 left-5 right-5 p-3 rounded-2xl bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-between font-mono text-xs text-slate-300 shadow-lg">
+                            <span class="flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                                <span class="text-white font-medium">Md. Sifat</span>
+                            </span>
+                            <span class="text-cyan-400 text-[11px]">BUBT &bull; 2027</span>
+                        </div>
                     </div>
                 </div>
-                <div id="hero-social-icons" class="flex flex-row lg:flex-col justify-center gap-3 shrink-0"></div>
+                <div id="hero-social-icons" class="flex justify-center gap-3 mt-6"></div>
             </div>
         </section>
 
@@ -95,61 +120,71 @@
         </div>
 
         <!-- About Me Section -->
-        <section class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center" id="about">
-            <div class="space-y-5">
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center" id="about">
+            <div class="space-y-5 lg:col-span-7">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-0.5 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
-                    <span id="about-eyebrow" class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold">About</span>
+                    <span id="about-eyebrow" class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold font-mono">Profile &bull; Who I Am</span>
                 </div>
-                <h2 id="about-heading" class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">Who I Am</h2>
+                <h2 id="about-heading" class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">Engineering With Purpose</h2>
                 <p id="about-text" class="text-base sm:text-lg text-slate-300 leading-relaxed font-light">
-                    I am a Computer Engineering student at <strong class="text-cyan-300 font-medium">Bangladesh University of Business and Technology (BUBT)</strong> (expected graduation 2027) with a deep passion for full-stack web development, cybersecurity, and IoT. I'm a fast learner who loves tackling real-world challenges through code and hardware projects.
+                    I am a Computer Science &amp; Engineering student at <strong class="text-cyan-300 font-medium">Bangladesh University of Business and Technology (BUBT)</strong> (expected graduation 2027). My technical focus spans frontend web architecture, IoT telemetry, and web security analysis.
                 </p>
-                <div class="grid grid-cols-2 gap-4 pt-2">
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
                     <div class="liquid-glass-refractive rounded-2xl p-4 border border-white/5">
-                        <p class="text-2xl sm:text-3xl font-bold text-cyan-400">2027</p>
+                        <p class="text-2xl sm:text-3xl font-bold font-mono text-cyan-400">2027</p>
                         <p class="text-xs text-slate-400 font-medium mt-1">Expected Graduation (BUBT)</p>
                     </div>
                     <div class="liquid-glass-refractive rounded-2xl p-4 border border-white/5">
-                        <p class="text-2xl sm:text-3xl font-bold text-indigo-400">4+</p>
-                        <p class="text-xs text-slate-400 font-medium mt-1">Core Tech Disciplines</p>
+                        <p class="text-2xl sm:text-3xl font-bold font-mono text-purple-400">4.67</p>
+                        <p class="text-xs text-slate-400 font-medium mt-1">HSC GPA / 5.00</p>
+                    </div>
+                    <div class="liquid-glass-refractive rounded-2xl p-4 border border-white/5 col-span-2 sm:col-span-1">
+                        <p class="text-2xl sm:text-3xl font-bold font-mono text-emerald-400">4.61</p>
+                        <p class="text-xs text-slate-400 font-medium mt-1">SSC GPA / 5.00</p>
                     </div>
                 </div>
             </div>
-            <div class="liquid-glass-refractive rounded-4xl p-6 sm:p-8 space-y-4 border border-white/10">
-                <h3 class="font-headline-lg text-xl font-bold text-slate-100 flex items-center gap-2">
-                    <span class="material-symbols-outlined text-cyan-400">rocket_launch</span>
-                    Focus Areas &amp; Passion
-                </h3>
-                <div class="space-y-3 text-sm text-slate-300 leading-relaxed">
+            
+            <div class="lg:col-span-5 liquid-glass-refractive rounded-4xl p-6 sm:p-8 space-y-4 border border-white/10 shadow-xl">
+                <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+                    <span class="font-mono text-xs text-cyan-400 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400"></span> core_competencies.json
+                    </span>
+                    <span class="text-xs font-mono text-slate-500">v2.0</span>
+                </div>
+                <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed font-light">
                     <div class="flex items-start gap-3">
                         <span class="w-2 h-2 rounded-full bg-cyan-400 mt-2 shrink-0 shadow-[0_0_8px_rgba(0,240,255,0.8)]"></span>
-                        <p><strong class="text-slate-100">IoT &amp; Embedded Systems:</strong> Developing connected solutions using ESP32, microcontrollers, real-time sensor integration, and Blynk cloud telemetry.</p>
+                        <p><strong class="text-slate-100 font-medium">Frontend Development:</strong> Building clean responsive UIs with modern JavaScript, React, Tailwind CSS, and glassmorphism principles.</p>
                     </div>
                     <div class="flex items-start gap-3">
-                        <span class="w-2 h-2 rounded-full bg-indigo-400 mt-2 shrink-0 shadow-[0_0_8px_rgba(129,140,248,0.8)]"></span>
-                        <p><strong class="text-slate-100">Cybersecurity Fundamentals:</strong> Exploring web security defenses, ethical penetration testing concepts, and Linux system hardening.</p>
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 mt-2 shrink-0 shadow-[0_0_8px_rgba(16,185,129,0.8)]"></span>
+                        <p><strong class="text-slate-100 font-medium">IoT &amp; Hardware:</strong> Prototype design using ESP32, multi-sensor calibration, Blynk mobile communication, and OLED display telemetry.</p>
                     </div>
                     <div class="flex items-start gap-3">
-                        <span class="w-2 h-2 rounded-full bg-teal-400 mt-2 shrink-0 shadow-[0_0_8px_rgba(45,212,191,0.8)]"></span>
-                        <p><strong class="text-slate-100">Full-Stack Development:</strong> Building clean, responsive web applications with modern styling, relational databases, and clean architecture.</p>
+                        <span class="w-2 h-2 rounded-full bg-rose-400 mt-2 shrink-0 shadow-[0_0_8px_rgba(244,63,94,0.8)]"></span>
+                        <p><strong class="text-slate-100 font-medium">Cybersecurity:</strong> Practical labs on SQL injection, XSS defense, CSRF mitigation, Linux security, and secure coding practices.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Work Section -->
+        <!-- Featured Projects Section (Clickable GitHub Cards, No Image Previews) -->
         <section class="space-y-8" id="work">
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-6">
                 <div class="space-y-3">
                     <div class="flex items-center gap-3">
                         <div class="w-10 h-0.5 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
-                        <span class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold">Portfolio</span>
+                        <span class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold font-mono">Repositories &bull; Works</span>
                     </div>
                     <h2 id="work-heading" class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">Featured Projects</h2>
+                    <p class="text-sm text-slate-400 max-w-lg font-light">
+                        Clicking any project card takes you directly to the exact GitHub repository.
+                    </p>
                     <div class="inline-flex liquid-glass-refractive rounded-full p-1.5 gap-1.5 max-w-full overflow-x-auto" id="work-tabs">
                         <button class="work-tab px-5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all duration-300 bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-[0_0_15px_rgba(0,240,255,0.3)]" data-tab="projects">Engineering Work</button>
-                        <button class="work-tab px-5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all duration-300 text-slate-400 hover:text-slate-200" data-tab="community">Community Work</button>
+                        <button class="work-tab px-5 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all duration-300 text-slate-400 hover:text-slate-200" data-tab="community">Organization &amp; Community</button>
                     </div>
                 </div>
                 <div class="flex gap-3">
@@ -173,265 +208,197 @@
             </div>
         </section>
 
-        <!-- Skills Section -->
+        <!-- Curriculum Vitae (CV) Section -->
+        <section class="space-y-10" id="cv">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-6">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-0.5 bg-gradient-to-r from-cyan-400 to-indigo-500"></div>
+                        <span class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold font-mono">Curriculum Vitae</span>
+                    </div>
+                    <h2 class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">
+                        Experience &amp; <span class="text-gradient-cyan">Education</span>
+                    </h2>
+                    <p class="text-sm text-slate-400 max-w-xl font-light">
+                        Full resume data with verified academic credentials, freelance work, and community leadership.
+                    </p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="cv.html" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold flex items-center gap-2 rounded-full shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:brightness-110 transition-all text-sm">
+                        <span class="material-symbols-outlined text-base">print</span>
+                        <span>Print / Save A4 CV</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- CV Bento Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+                <!-- Column 1: Experience (6 cols) -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="liquid-glass-refractive rounded-4xl p-6 sm:p-8 space-y-6 border border-white/10">
+                        <div class="flex items-center gap-3 border-b border-white/[0.08] pb-4">
+                            <span class="w-10 h-10 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                                <span class="material-symbols-outlined text-xl">work</span>
+                            </span>
+                            <div>
+                                <h3 class="font-headline-lg text-lg font-bold text-slate-100">Experience</h3>
+                                <p class="text-xs text-slate-400 font-mono">Professional &bull; Freelance &bull; Community</p>
+                            </div>
+                        </div>
+
+                        <!-- Job 1 -->
+                        <div class="space-y-2 border-l-2 border-cyan-400/40 pl-4 py-1">
+                            <div class="flex justify-between items-baseline flex-wrap gap-2">
+                                <h4 class="font-bold text-slate-100 text-base">Frontend Developer | Freelance</h4>
+                                <span class="font-mono text-xs text-cyan-400 font-semibold">2023 – Present</span>
+                            </div>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-300 font-light list-disc list-inside">
+                                <li>Developed responsive websites and web applications using modern frontend technologies.</li>
+                                <li>Worked with clients and team members to transform requirements into functional digital solutions.</li>
+                                <li>Contributed to practical websites and applications with a focus on usability and performance.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Job 2 -->
+                        <div class="space-y-2 border-l-2 border-purple-400/40 pl-4 py-1">
+                            <div class="flex justify-between items-baseline flex-wrap gap-2">
+                                <h4 class="font-bold text-slate-100 text-base">Community Manager | Telegram Projects</h4>
+                                <span class="font-mono text-xs text-purple-400 font-semibold">2022 – Present</span>
+                            </div>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-300 font-light list-disc list-inside">
+                                <li>Managed and moderated online communities across multiple Telegram projects &amp; The Architect.</li>
+                                <li>Handled community communication, moderation, and day-to-day community operations.</li>
+                                <li>Collaborated with project teams to maintain engagement and resolve community issues.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Education (6 cols) -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="liquid-glass-refractive rounded-4xl p-6 sm:p-8 space-y-6 border border-white/10">
+                        <div class="flex items-center gap-3 border-b border-white/[0.08] pb-4">
+                            <span class="w-10 h-10 rounded-xl bg-purple-400/10 border border-purple-400/20 flex items-center justify-center text-purple-400">
+                                <span class="material-symbols-outlined text-xl">school</span>
+                            </span>
+                            <div>
+                                <h3 class="font-headline-lg text-lg font-bold text-slate-100">Education</h3>
+                                <p class="text-xs text-slate-400 font-mono">Academic Background &amp; Honors</p>
+                            </div>
+                        </div>
+
+                        <!-- Degree 1 -->
+                        <div class="space-y-1 border-l-2 border-cyan-400/40 pl-4 py-1">
+                            <div class="flex justify-between items-baseline flex-wrap gap-2">
+                                <h4 class="font-bold text-slate-100 text-sm sm:text-base">B.Sc. in Computer Science &amp; Engineering</h4>
+                                <span class="font-mono text-xs text-cyan-400 font-semibold">2023 – 2027</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-300">Bangladesh University of Business &amp; Technology (BUBT)</p>
+                            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-cyan-400/10 text-cyan-300 border border-cyan-400/20">Expected Graduation: 2027</span>
+                        </div>
+
+                        <!-- Degree 2 -->
+                        <div class="space-y-1 border-l-2 border-purple-400/40 pl-4 py-1">
+                            <div class="flex justify-between items-baseline flex-wrap gap-2">
+                                <h4 class="font-bold text-slate-100 text-sm sm:text-base">Higher Secondary Certificate (HSC)</h4>
+                                <span class="font-mono text-xs text-purple-400 font-bold">GPA: 4.67 / 5.00</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-300">Barguna Government College</p>
+                        </div>
+
+                        <!-- Degree 3 -->
+                        <div class="space-y-1 border-l-2 border-emerald-400/40 pl-4 py-1">
+                            <div class="flex justify-between items-baseline flex-wrap gap-2">
+                                <h4 class="font-bold text-slate-100 text-sm sm:text-base">Secondary School Certificate (SSC)</h4>
+                                <span class="font-mono text-xs text-emerald-400 font-bold">GPA: 4.61 / 5.00</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-300">Barguna Zilla School</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3: Skills & Competencies Summary Banner (12 cols) -->
+                <div class="lg:col-span-12 liquid-glass-refractive rounded-4xl p-6 sm:p-8 border border-white/10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="font-mono text-xs text-cyan-400 uppercase tracking-widest font-semibold mb-3 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-base">code</span> Technical Stack
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">HTML5</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">CSS3</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">JavaScript</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">React</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">C++</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">Python</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">Kotlin</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">MySQL</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">PostgreSQL</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs font-mono text-slate-300 border border-white/[0.08]">ESP32 / IoT</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-mono text-xs text-purple-400 uppercase tracking-widest font-semibold mb-3 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-base">psychology</span> Soft Skills
+                        </h4>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs text-slate-300 border border-white/[0.08]">Communication</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs text-slate-300 border border-white/[0.08]">Problem Solving</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs text-slate-300 border border-white/[0.08]">Teamwork</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs text-slate-300 border border-white/[0.08]">Leadership</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/[0.04] text-xs text-slate-300 border border-white/[0.08]">Fast Learner</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-mono text-xs text-emerald-400 uppercase tracking-widest font-semibold mb-3 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-base">language</span> Languages &bull; Contact
+                        </h4>
+                        <div class="space-y-2 text-xs sm:text-sm text-slate-300">
+                            <div class="flex justify-between items-center">
+                                <span>Bengali:</span>
+                                <span class="font-mono text-cyan-400 font-bold">Native</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>English:</span>
+                                <span class="font-mono text-slate-400">Professional Working</span>
+                            </div>
+                            <div class="pt-1 flex items-center gap-2 text-slate-400 text-xs">
+                                <span class="material-symbols-outlined text-sm text-cyan-400">location_on</span>
+                                <span>Dhaka, Bangladesh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
         <section class="space-y-10" id="skills">
             <div class="flex flex-col items-center text-center space-y-3">
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-0.5 bg-gradient-to-r from-transparent to-cyan-400"></div>
-                    <span id="skills-eyebrow" class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold">Skills</span>
+                    <span id="skills-eyebrow" class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold font-mono">Competencies</span>
                     <div class="w-10 h-0.5 bg-gradient-to-l from-transparent to-cyan-400"></div>
                 </div>
                 <h2 class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">
-                    <span id="skills-heading">Tools &amp; Technologies</span> <span id="skills-heading-highlight" class="text-gradient-cyan">I Use</span>
+                    <span id="skills-heading">Tools &amp; Technologies</span> <span id="skills-heading-highlight" class="text-gradient-cyan">I Master</span>
                 </h2>
             </div>
-            <div id="skills-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start"></div>
-        </section>
-
-        <!-- Resume Section -->
-        <section class="space-y-10" id="resume">
-            <div class="flex flex-col items-center text-center space-y-3">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-0.5 bg-gradient-to-r from-transparent to-cyan-400"></div>
-                    <span class="font-label-md text-xs text-cyan-400 uppercase tracking-widest font-semibold">Background</span>
-                    <div class="w-10 h-0.5 bg-gradient-to-l from-transparent to-cyan-400"></div>
-                </div>
-                <h2 class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">
-                    My <span class="text-gradient-cyan">Resume</span>
-                </h2>
-                <p class="text-base text-slate-300 max-w-xl leading-relaxed font-light">
-                    A comprehensive overview of my education, technical competencies, academic projects, and background.
-                </p>
-            </div>
-
-            <!-- Resume Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-
-                <!-- Left Column: Summary + Education + Soft Skills + Languages -->
-                <div class="flex flex-col gap-6">
-
-                    <!-- Summary -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-3">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">person</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Summary</h3>
-                        </div>
-                        <p class="text-sm text-slate-300 leading-relaxed font-light">
-                            Motivated Computer Engineering student with hands-on experience in software development, IoT, and cybersecurity. Passionate about building practical applications that solve real-world problems. Quick learner with strong problem-solving abilities.
-                        </p>
-                    </div>
-
-                    <!-- Education -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-4">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">school</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Education</h3>
-                        </div>
-                        <div class="flex flex-col gap-1.5">
-                            <p class="font-bold text-sm text-slate-100">B.Sc. in Computer Engineering</p>
-                            <p class="text-xs text-cyan-300">Bangladesh University of Business and Technology (BUBT)</p>
-                            <span class="mt-1 px-3 py-1 rounded-full liquid-glass-refractive text-[10px] font-bold self-start text-cyan-400 border border-cyan-400/30">Expected 2027 — IN PROGRESS</span>
-                        </div>
-                    </div>
-
-                    <!-- Soft Skills -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-3">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">psychology</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Soft Skills</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Problem Solving</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Teamwork</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Analytical Thinking</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Time Management</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Fast Learner</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Adaptability</span>
-                        </div>
-                    </div>
-
-                    <!-- Languages -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-3">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">language</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Languages</h3>
-                        </div>
-                        <div class="flex flex-col gap-2.5">
-                            <div class="flex justify-between items-center text-sm">
-                                <span class="font-medium text-slate-200">Bengali</span>
-                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-cyan-400/10 text-cyan-300 border border-cyan-400/20">Native</span>
-                            </div>
-                            <div class="flex justify-between items-center text-sm">
-                                <span class="font-medium text-slate-200">English</span>
-                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-white/10 text-slate-300 border border-white/10">Professional Working</span>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- Middle Column: Technical Skills Breakdown -->
-                <div class="flex flex-col gap-6">
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-5">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">code</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Technical Skills</h3>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Programming Languages</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">C++</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Java</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Python</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">HTML5</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">CSS3</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">JavaScript</span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Web Development</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Responsive Design</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Tailwind CSS</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">DOM Manipulation</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">RESTful APIs</span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Databases</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">MySQL</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Relational Modeling</span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">IoT &amp; Embedded Systems</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">ESP32</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Arduino IDE</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Sensors &amp; Actuators</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Motor Control</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">OLED Displays</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Blynk IoT</span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Cybersecurity</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">SQL Injection</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">XSS</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">CSRF</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Linux Fundamentals</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Network Security</span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">Developer Tools</p>
-                            <div class="flex flex-wrap gap-2">
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">VS Code</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Git &amp; GitHub</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Linux CLI</span>
-                                <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Vercel</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Column: Academic Projects + Coursework + Contact Info -->
-                <div class="flex flex-col gap-6">
-
-                    <!-- Academic Projects -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-4">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">work</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Academic Projects</h3>
-                        </div>
-                        <div class="flex flex-col gap-4">
-                            <div class="border-l-2 border-cyan-400/40 pl-4 space-y-1">
-                                <p class="font-bold text-sm text-slate-100">University One-Stop Service App</p>
-                                <p class="text-xs text-cyan-400">Capstone Project</p>
-                                <p class="text-xs text-slate-400 leading-relaxed">All-in-one platform with Blood Donation, Maintenance Reporting, Doctor Availability, Bus Schedule, and University News.</p>
-                            </div>
-                            <div class="border-l-2 border-cyan-400/40 pl-4 space-y-1">
-                                <p class="font-bold text-sm text-slate-100">Smart IoT Rickshaw Monitoring</p>
-                                <p class="text-xs text-cyan-400">ESP32 &amp; Blynk IoT</p>
-                                <p class="text-xs text-slate-400 leading-relaxed">Speed &amp; crash detection, temperature monitoring, OLED display, mobile app via Blynk.</p>
-                            </div>
-                            <div class="border-l-2 border-cyan-400/40 pl-4 space-y-1">
-                                <p class="font-bold text-sm text-slate-100">Blood Donation Website</p>
-                                <p class="text-xs text-cyan-400">Web Application</p>
-                                <p class="text-xs text-slate-400 leading-relaxed">Connects blood donors with recipients with quick donor search and emergency requests.</p>
-                            </div>
-                            <div class="border-l-2 border-cyan-400/40 pl-4 space-y-1">
-                                <p class="font-bold text-sm text-slate-100">Personal Portfolio Website</p>
-                                <p class="text-xs text-cyan-400">Responsive Web Design</p>
-                                <p class="text-xs text-slate-400 leading-relaxed">Modern portfolio showcasing projects, skills, and contact information with glassmorphism design.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Coursework -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-3">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">menu_book</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Coursework</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">OOP</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Data Structures &amp; Algorithms</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Database Management</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Computer Networks</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Operating Systems</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">Cyber Security</span>
-                            <span class="px-3 py-1 rounded-full bg-white/[0.04] text-slate-300 text-xs border border-white/[0.06]">IoT</span>
-                        </div>
-                    </div>
-
-                    <!-- Quick Contact Card inside Resume -->
-                    <div class="liquid-glass-refractive rounded-4xl p-6 flex flex-col gap-3.5">
-                        <div class="flex items-center gap-3 mb-1">
-                            <span class="material-symbols-outlined text-cyan-400">contact_page</span>
-                            <h3 class="font-headline-lg text-sm font-bold uppercase tracking-widest text-cyan-400">Contact Details</h3>
-                        </div>
-                        <div class="flex flex-col gap-2.5 text-xs sm:text-sm">
-                            <div class="flex items-center gap-2.5">
-                                <span class="material-symbols-outlined text-sm text-cyan-400">mail</span>
-                                <a href="mailto:mdsifatmahmud01777@gmail.com" class="text-slate-300 hover:text-cyan-300 transition-colors">mdsifatmahmud01777@gmail.com</a>
-                            </div>
-                            <div class="flex items-center gap-2.5">
-                                <span class="material-symbols-outlined text-sm text-cyan-400">phone</span>
-                                <span class="text-slate-300">+880 1623584110</span>
-                            </div>
-                            <div class="flex items-center gap-2.5">
-                                <span class="material-symbols-outlined text-sm text-cyan-400">location_on</span>
-                                <span class="text-slate-300">Dhaka, Bangladesh</span>
-                            </div>
-                            <div class="flex items-center gap-2.5">
-                                <i class="fa-brands fa-github text-sm text-cyan-400"></i>
-                                <a href="https://github.com/mdsifat01777-boop" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-cyan-300 transition-colors">github.com/mdsifat01777-boop</a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+            <div id="skills-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
         </section>
 
         <!-- Contact Section -->
         <section class="space-y-8 pb-12" id="contact">
-            <div class="liquid-glass-refractive rounded-5xl p-8 sm:p-14 flex flex-col items-center text-center gap-6 border border-cyan-400/20 shadow-[0_10px_50px_-10px_rgba(0,240,255,0.1)]">
-                <div class="w-14 h-14 rounded-2xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400 shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+            <div class="liquid-glass-refractive rounded-5xl p-8 sm:p-14 flex flex-col items-center text-center gap-6 border border-cyan-400/25 shadow-[0_10px_60px_-10px_rgba(0,240,255,0.15)]">
+                <div class="w-16 h-16 rounded-2xl bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.25)]">
                     <span class="material-symbols-outlined text-3xl">mail</span>
                 </div>
-                <h2 id="contact-heading" class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">Get In Touch</h2>
+                <h2 id="contact-heading" class="font-headline-lg text-3xl sm:text-5xl font-extrabold text-slate-100">Let's Connect &amp; Build</h2>
                 <p id="contact-text" class="text-base sm:text-lg text-slate-300 max-w-xl leading-relaxed font-light">
-                    Have a project or collaboration in mind, or want to discuss IoT, software development, or cybersecurity? Feel free to reach out anytime.
+                    Have an interesting project, developer opportunity, or want to discuss IoT, full-stack, and cybersecurity? Reach out anytime.
                 </p>
                 <a id="contact-email-link" href="mailto:mdsifatmahmud01777@gmail.com" class="px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold bounce-feedback rounded-full shadow-[0_0_30px_rgba(0,240,255,0.35)] hover:brightness-110 transition-all flex items-center gap-2.5 text-sm sm:text-base">
                     <span class="material-symbols-outlined text-lg">send</span>
@@ -449,12 +416,12 @@
     </main>
 
     <!-- Footer -->
-    <footer class="w-full py-12 px-6 sm:px-12 flex flex-col md:flex-row justify-between items-center gap-6 bg-slate-950/40 border-t border-white/5 backdrop-blur-xl">
+    <footer class="w-full py-12 px-6 sm:px-12 flex flex-col md:flex-row justify-between items-center gap-6 bg-slate-950/60 border-t border-white/5 backdrop-blur-xl">
         <div class="flex flex-col gap-1 text-center md:text-left">
             <div id="footer-name" class="text-xl font-bold text-slate-100">Md. Sifat</div>
-            <p id="footer-copyright" class="text-xs text-slate-500">© 2026 Md. Sifat. Built with precision.</p>
+            <p id="footer-copyright" class="text-xs text-slate-500 font-mono">© 2026 Md. Sifat. Built with precision.</p>
         </div>
-        <div id="footer-social-links" class="flex flex-wrap justify-center gap-6"></div>
+        <div id="footer-social-links" class="flex flex-wrap justify-center gap-6 font-mono text-xs"></div>
         <button class="w-12 h-12 liquid-glass-refractive flex items-center justify-center cursor-pointer hover:border-cyan-400/40 text-slate-300 hover:text-cyan-400 transition-all bounce-feedback rounded-full" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Scroll to top">
             <span class="material-symbols-outlined text-xl">arrow_upward</span>
         </button>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Sifat — Curriculum Vitae</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #0b0f19;
+            font-family: 'Outfit', Arial, sans-serif;
+            color: #1a1a1a;
+            padding: 30px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cv-actions {
+            width: 100%;
+            max-width: 210mm;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #00f0ff 0%, #3b82f6 100%);
+            color: #ffffff;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0, 240, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 240, 255, 0.5);
+        }
+
+        .btn-back {
+            background: rgba(255, 255, 255, 0.1);
+            color: #e2e8f0;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-back:hover {
+            background: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+
+        /* ================= A4 CV PAGE ================= */
+        .cv {
+            width: 210mm;
+            min-height: 297mm;
+            background: #ffffff;
+            padding: 18mm 20mm 15mm 20mm;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            border-radius: 4px;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 22px;
+        }
+
+        .header-info {
+            flex: 1;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 4px;
+            letter-spacing: -0.5px;
+        }
+
+        .header h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #0284c7;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .contact, .links {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 13.5px;
+            color: #475569;
+            margin-bottom: 4px;
+        }
+
+        .contact span.divider, .links span.divider {
+            color: #cbd5e1;
+        }
+
+        a {
+            color: #0284c7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .photo-container {
+            width: 44mm;
+            height: 44mm;
+            flex-shrink: 0;
+            margin-left: 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #0284c7;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+        }
+
+        /* SECTIONS */
+        section {
+            margin-bottom: 18px;
+        }
+
+        section h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .section-line {
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, #0284c7 0%, #cbd5e1 100%);
+            margin-top: 4px;
+            margin-bottom: 10px;
+        }
+
+        .profile-text {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #334155;
+        }
+
+        /* EXPERIENCE */
+        .experience-item {
+            margin-bottom: 12px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 4px;
+        }
+
+        .job-header strong {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .job-header span {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: #0284c7;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 13.5px;
+            line-height: 1.45;
+            color: #334155;
+            margin-bottom: 3px;
+        }
+
+        /* PROJECTS */
+        .project-item {
+            margin-bottom: 10px;
+        }
+
+        .project-item strong {
+            display: block;
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 2px;
+        }
+
+        .project-item p {
+            font-size: 13.5px;
+            line-height: 1.4;
+            color: #475569;
+        }
+
+        /* EDUCATION */
+        .education-item {
+            margin-bottom: 9px;
+        }
+
+        .education-item strong {
+            font-size: 14.5px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .education-item p {
+            font-size: 13.5px;
+            line-height: 1.35;
+            color: #475569;
+        }
+
+        .education-item .grade {
+            font-weight: 600;
+            color: #0284c7;
+        }
+
+        /* SKILLS */
+        .skills-grid {
+            display: flex;
+            gap: 40px;
+        }
+
+        .skills-grid > div {
+            flex: 1;
+        }
+
+        .skills-grid strong {
+            display: block;
+            font-size: 14.5px;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+
+        .skills-grid p {
+            font-size: 13.5px;
+            line-height: 1.4;
+            color: #475569;
+            margin-bottom: 3px;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+            .cv-actions {
+                display: none;
+            }
+            .cv {
+                box-shadow: none;
+                width: 210mm;
+                min-height: 297mm;
+                margin: 0;
+                padding: 16mm 18mm 12mm 18mm;
+            }
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+
+        @media screen and (max-width: 850px) {
+            .cv {
+                width: 100%;
+                min-height: auto;
+                padding: 25px 20px;
+            }
+            .header {
+                flex-direction: column-reverse;
+                gap: 15px;
+            }
+            .photo-container {
+                margin-left: 0;
+                width: 90px;
+                height: 90px;
+            }
+            .skills-grid {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-actions">
+        <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+        <button onclick="window.print()" class="btn btn-primary">🖨️ Print / Save as PDF</button>
+    </div>
+
+    <main class="cv">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-info">
+                <h1>Md. Sifat</h1>
+                <h2>Computer Engineering Student</h2>
+                <div class="contact">
+                    <span>Dhaka, Bangladesh</span>
+                    <span class="divider">|</span>
+                    <span>+880 1623584110</span>
+                    <span class="divider">|</span>
+                    <a href="mailto:mdsifatmahmud01777@gmail.com">mdsifatmahmud01777@gmail.com</a>
+                </div>
+                <div class="links">
+                    <span>Website:</span>
+                    <a href="https://www.sifatzayan.me/" target="_blank">www.sifatzayan.me</a>
+                    <span class="divider">|</span>
+                    <span>GitHub:</span>
+                    <a href="https://github.com/mdsifat01777-boop" target="_blank">github.com/mdsifat01777-boop</a>
+                </div>
+            </div>
+            <div class="photo-container">
+                <img src="assets/images/myprofile.png" alt="Md. Sifat">
+            </div>
+        </header>
+
+        <!-- PROFILE -->
+        <section>
+            <h3>Profile</h3>
+            <div class="section-line"></div>
+            <p class="profile-text">
+                Motivated Computer Science &amp; Engineering student with hands-on experience in frontend development, IoT, cybersecurity, and community management. Passionate about building practical applications and technology solutions that solve real-world problems.
+            </p>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section>
+            <h3>Experience</h3>
+            <div class="section-line"></div>
+            <div class="experience-item">
+                <div class="job-header">
+                    <strong>Frontend Developer | Freelance</strong>
+                    <span>2023–Present</span>
+                </div>
+                <ul>
+                    <li>Developed responsive websites and web applications using modern frontend technologies.</li>
+                    <li>Worked with clients and team members to transform requirements into functional digital solutions.</li>
+                    <li>Contributed to practical websites and applications with a focus on usability and performance.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <div class="job-header">
+                    <strong>Community Manager | Telegram Projects</strong>
+                    <span>2022–Present</span>
+                </div>
+                <ul>
+                    <li>Managed and moderated online communities across multiple Telegram projects.</li>
+                    <li>Handled community communication, moderation, and day-to-day community operations.</li>
+                    <li>Collaborated with project teams to maintain engagement and resolve community issues.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section>
+            <h3>Projects</h3>
+            <div class="section-line"></div>
+            <div class="project-item">
+                <strong>FixIt — University One Stop Service Platform</strong>
+                <p>Campus service platform designed to centralize maintenance requests, lost and found, doctor scheduling, blood management, university bus schedules, and university news.</p>
+            </div>
+            <div class="project-item">
+                <strong>Smart Rickshaw IoT System</strong>
+                <p>ESP32-based IoT prototype featuring accident detection, motor speed control, temperature monitoring, OLED display, sensors, and mobile application control.</p>
+            </div>
+            <div class="project-item">
+                <strong>Cybersecurity Laboratory Projects</strong>
+                <p>Practical work involving SQL Injection, XSS, CSRF, Linux security, and secure coding concepts.</p>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section>
+            <h3>Education</h3>
+            <div class="section-line"></div>
+            <div class="education-item">
+                <strong>B.Sc. in Computer Science &amp; Engineering (CSE)</strong>
+                <p>Bangladesh University of Business &amp; Technology (BUBT)</p>
+                <p>Expected Graduation: 2027</p>
+            </div>
+            <div class="education-item">
+                <strong>Higher Secondary Certificate (HSC)</strong>
+                <p>Barguna Government College</p>
+                <p class="grade">GPA: 4.67 / 5.00</p>
+            </div>
+            <div class="education-item">
+                <strong>Secondary School Certificate (SSC)</strong>
+                <p>Barguna Zilla School</p>
+                <p class="grade">GPA: 4.61 / 5.00</p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section>
+            <h3>Skills &amp; Abilities</h3>
+            <div class="section-line"></div>
+            <div class="skills-grid">
+                <div>
+                    <strong>Technical Skills</strong>
+                    <p>HTML5 • CSS3 • JavaScript • React • C++ • Python</p>
+                    <p>PostgreSQL • MySQL • SQL • Git • GitHub • Supabase</p>
+                    <p>ESP32 • IoT • Cybersecurity</p>
+                </div>
+                <div>
+                    <strong>Soft Skills</strong>
+                    <p>Communication • Problem Solving • Teamwork • Leadership</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

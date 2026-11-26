@@ -2,152 +2,222 @@
   "site": {
     "name": "Md. Sifat",
     "seo_title": "Md. Sifat — Computer Engineering Student & Developer",
-    "seo_description": "Portfolio of Md. Sifat — Computer Engineering student at BUBT specializing in Software Development, IoT, and Cybersecurity.",
+    "seo_description": "Portfolio of Md. Sifat — Computer Science & Engineering student at BUBT with hands-on experience in Software Development, IoT, and Cybersecurity.",
     "hero_badge": "Available for hire & collaboration",
     "hero_heading": "Hi, I'm",
     "hero_heading_highlight": "Md. Sifat",
-    "hero_bio": "Motivated Computer Engineering student with hands-on experience in software development, IoT, and cybersecurity. Passionate about building practical applications that solve real-world problems.",
-    "hero_button_text": "See Resume",
+    "hero_bio": "Motivated Computer Science & Engineering student with hands-on experience in frontend development, IoT, cybersecurity, and community management. Passionate about building practical applications and technology solutions that solve real-world problems.",
+    "hero_button_text": "View Curriculum Vitae",
     "hero_photo_url": "assets/images/myprofile.png",
     "primary_cta_link": "https://github.com/mdsifat01777-boop",
-    "resume_url": "#resume",
+    "resume_url": "#cv",
+    "cv_file_url": "cv.html",
     "contact_email": "mdsifatmahmud01777@gmail.com",
     "contact_phone": "+880 1623584110",
     "contact_address": "Dhaka, Bangladesh",
-    "footer_name": "Sifat",
+    "footer_name": "Md. Sifat",
     "footer_copyright": "© 2026 Md. Sifat. Built with precision."
   },
   "projects": [
     {
-      "id": "one-stop-service",
-      "title": "University One-Stop Service App",
-      "description": "All-in-one university platform with Blood Donation, Maintenance Reporting, Doctor Availability, Bus Schedule, and University News — improving communication between students and administration.",
+      "id": "s-download-manager",
+      "title": "S-Download-Manager",
+      "repo_name": "mdsifat01777-boop/S-Download-Manager",
+      "description": "High-performance multi-threaded Android download manager built with modern Kotlin, background service workers, pause/resume handling, and clean material architecture.",
+      "tag": "KOTLIN",
+      "section": "engineering",
+      "github_url": "https://github.com/mdsifat01777-boop/S-Download-Manager",
+      "link_url": "https://github.com/mdsifat01777-boop/S-Download-Manager",
+      "language": "Kotlin",
+      "language_color": "#a97bff",
+      "icon": "download",
+      "technologies": ["Kotlin", "Android SDK", "Coroutines", "Multi-Threading"]
+    },
+    {
+      "id": "namal-store",
+      "title": "Namal — Online Store",
+      "repo_name": "mdsifat01777-boop/namal",
+      "description": "Modern full-featured eCommerce store for Namal with dynamic catalog filtering, interactive cart management, smooth checkout flow, and mobile-first design.",
+      "tag": "ECOMMERCE",
+      "section": "engineering",
+      "github_url": "https://github.com/mdsifat01777-boop/namal",
+      "link_url": "https://github.com/mdsifat01777-boop/namal",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "icon": "shopping_cart",
+      "technologies": ["JavaScript", "HTML5", "CSS3", "eCommerce", "Responsive"]
+    },
+    {
+      "id": "fixit-service-app",
+      "title": "FixIt — University One Stop Service",
+      "repo_name": "mdsifat01777-boop/FixIt-University",
+      "description": "Campus service platform designed to centralize maintenance requests, lost & found, doctor scheduling, blood management, bus schedules, and university announcements.",
       "tag": "CAPSTONE",
       "section": "engineering",
-      "link_url": null,
       "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "language": "Web Platform",
+      "language_color": "#38bdf8",
       "icon": "school",
-      "gradient": "from-cyan-500/20 via-blue-500/10 to-indigo-500/20",
-      "accent": "#00f0ff",
-      "technologies": ["Web Application", "MySQL", "Authentication", "UI/UX"]
+      "technologies": ["Full-Stack", "MySQL", "Authentication", "Campus ERP"]
     },
     {
-      "id": "iot-rickshaw",
-      "title": "Smart IoT Rickshaw Monitoring",
-      "description": "ESP32-based smart rickshaw prototype with real-time speed monitoring, crash detection, temperature monitoring, OLED display, and mobile connectivity via Blynk IoT.",
+      "id": "smart-rickshaw",
+      "title": "Smart Rickshaw IoT System",
+      "repo_name": "mdsifat01777-boop/Smart-Rickshaw-IoT",
+      "description": "ESP32-based IoT prototype featuring real-time accident detection, motor speed control, temperature monitoring, OLED display, and mobile app control via Blynk.",
       "tag": "IoT",
       "section": "engineering",
-      "link_url": null,
       "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
-      "icon": "sensors",
-      "gradient": "from-teal-500/20 via-emerald-500/10 to-cyan-500/20",
-      "accent": "#10b981",
-      "technologies": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors"]
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "language": "C++ / ESP32",
+      "language_color": "#10b981",
+      "icon": "memory",
+      "technologies": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors", "Hardware"]
     },
     {
-      "id": "blood-donation",
-      "title": "Blood Donation Website",
-      "description": "Web application connecting blood donors with recipients, featuring fast blood-group search, location filtering, and emergency request broadcasting.",
-      "tag": "WEB",
+      "id": "cybersecurity-lab",
+      "title": "Cybersecurity Laboratory Projects",
+      "repo_name": "mdsifat01777-boop/Cybersecurity-Lab",
+      "description": "Practical penetration testing and security defense: analyzing SQL injection prevention, XSS/CSRF mitigations, Linux security hardening, and secure coding practices.",
+      "tag": "SECURITY",
       "section": "engineering",
-      "link_url": null,
       "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
-      "icon": "favorite",
-      "gradient": "from-rose-500/20 via-red-500/10 to-pink-500/20",
-      "accent": "#f43f5e",
-      "technologies": ["HTML5/CSS3", "JavaScript", "MySQL", "PHP"]
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "language": "Security / Linux",
+      "language_color": "#f43f5e",
+      "icon": "security",
+      "technologies": ["OWASP Top 10", "SQL Injection", "XSS", "CSRF", "Linux"]
     },
     {
       "id": "portfolio-website",
-      "title": "Personal Portfolio Website",
-      "description": "Ultra-responsive personal portfolio with refractive liquid glassmorphism, interactive particle canvas, dynamic tabs, and seamless navigation.",
-      "tag": "WEB",
+      "title": "My-Portfolio Website",
+      "repo_name": "mdsifat01777-boop/My-Portfolio",
+      "description": "Interactive developer portfolio engineered with refractive liquid glassmorphism, zero-downtime static JSON architecture, dynamic CV viewer, and particle canvas.",
+      "tag": "PORTFOLIO",
       "section": "engineering",
-      "link_url": "https://www.sifatzayan.me/",
       "github_url": "https://github.com/mdsifat01777-boop/My-Portfolio",
-      "image_url": null,
+      "link_url": "https://www.sifatzayan.me/",
+      "language": "JavaScript",
+      "language_color": "#00f0ff",
       "icon": "devices",
-      "gradient": "from-violet-500/20 via-purple-500/10 to-indigo-500/20",
-      "accent": "#8b5cf6",
-      "technologies": ["Tailwind CSS", "Glassmorphism", "JavaScript", "Vercel"]
+      "technologies": ["Tailwind CSS", "JavaScript", "Vercel", "Glassmorphism"]
+    },
+    {
+      "id": "frontend-freelance",
+      "title": "Frontend Developer | Freelance",
+      "repo_name": "mdsifat01777-boop/client-work",
+      "description": "Developed responsive websites and web applications using modern frontend technologies. Worked directly with clients and teams to translate requirements into functional digital products.",
+      "tag": "CLIENT WORK",
+      "section": "community",
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "language": "React & Web",
+      "language_color": "#61dafb",
+      "icon": "web",
+      "technologies": ["React", "JavaScript", "HTML5", "CSS3", "UI/UX"]
+    },
+    {
+      "id": "community-manager",
+      "title": "Community Manager | Telegram & The Architect",
+      "repo_name": "mdsifat01777-boop/community",
+      "description": "Managed and moderated online tech communities across multiple Telegram projects and The Architect organization. Handled day-to-day operations, communication, and engagement.",
+      "tag": "COMMUNITY",
+      "section": "community",
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "language": "Operations",
+      "language_color": "#818cf8",
+      "icon": "groups",
+      "technologies": ["Community Management", "Moderation", "Leadership", "Engagement"]
     },
     {
       "id": "open-source",
       "title": "Open Source Contributions",
-      "description": "Actively contributing to open-source developer tooling, learning modern best practices, and building utilities for developers and peers.",
-      "tag": "COMMUNITY",
+      "repo_name": "mdsifat01777-boop/open-source",
+      "description": "Actively contributing to open-source developer tooling, participating in collaborative academic projects, and engineering tools for peers and developers.",
+      "tag": "OPEN SOURCE",
       "section": "community",
+      "github_url": "https://github.com/mdsifat01777-boop",
       "link_url": "https://github.com/mdsifat01777-boop",
-      "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
+      "language": "Git & GitHub",
+      "language_color": "#38bdf8",
       "icon": "terminal",
-      "gradient": "from-indigo-500/20 via-blue-500/10 to-cyan-500/20",
-      "accent": "#6366f1",
-      "technologies": ["Git", "GitHub", "Collaboration", "Open Source"]
+      "technologies": ["Git", "GitHub", "Code Collaboration", "Open Source"]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Frontend Developer",
+      "organization": "Freelance",
+      "period": "2023 – Present",
+      "bullets": [
+        "Developed responsive websites and web applications using modern frontend technologies.",
+        "Worked with clients and team members to transform requirements into functional digital solutions.",
+        "Contributed to practical websites and applications with a focus on usability and performance."
+      ]
     },
     {
-      "id": "student-developer",
-      "title": "Student Developer at BUBT",
-      "description": "Active Computer Engineering student collaborating on academic software initiatives, lab projects, and hardware/software integration prototypes.",
-      "tag": "ACADEMIC",
-      "section": "community",
-      "link_url": null,
-      "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
-      "icon": "groups",
-      "gradient": "from-cyan-500/20 via-sky-500/10 to-blue-500/20",
-      "accent": "#0ea5e9",
-      "technologies": ["Computer Engineering", "Peer Collaboration", "Mentorship"]
+      "title": "Community Manager",
+      "organization": "Telegram Projects & The Architect",
+      "period": "2022 – Present",
+      "bullets": [
+        "Managed and moderated online communities across multiple Telegram projects.",
+        "Handled community communication, moderation, and day-to-day community operations.",
+        "Collaborated with project teams to maintain engagement and resolve community issues."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Computer Science & Engineering (CSE)",
+      "institution": "Bangladesh University of Business & Technology (BUBT)",
+      "timeline": "Expected Graduation: 2027",
+      "grade": "In Progress"
     },
     {
-      "id": "cybersecurity-enthusiast",
-      "title": "Cybersecurity & Ethical Hacking",
-      "description": "Practicing hands-on cybersecurity fundamentals, security vulnerability audits, SQL injection defenses, XSS mitigation, and Linux system security.",
-      "tag": "SECURITY",
-      "section": "community",
-      "link_url": null,
-      "github_url": "https://github.com/mdsifat01777-boop",
-      "image_url": null,
-      "icon": "shield",
-      "gradient": "from-emerald-500/20 via-teal-500/10 to-cyan-500/20",
-      "accent": "#10b981",
-      "technologies": ["Web Security", "OWASP Top 10", "Linux", "Ethical Hacking"]
+      "degree": "Higher Secondary Certificate (HSC)",
+      "institution": "Barguna Government College",
+      "timeline": "Completed",
+      "grade": "GPA: 4.67 / 5.00"
+    },
+    {
+      "degree": "Secondary School Certificate (SSC)",
+      "institution": "Barguna Zilla School",
+      "timeline": "Completed",
+      "grade": "GPA: 4.61 / 5.00"
     }
   ],
   "skills": [
     {
       "category": "Programming Languages",
       "icon": "code",
-      "names": ["C++", "Java", "Python", "HTML5", "CSS3", "JavaScript"]
+      "names": ["C++", "Java", "Python", "Kotlin", "HTML5", "CSS3", "JavaScript"]
     },
     {
       "category": "Web Development",
       "icon": "web",
-      "names": ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Responsive Design", "MySQL"]
+      "names": ["React", "HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Responsive Design"]
+    },
+    {
+      "category": "Databases & Backend",
+      "icon": "database",
+      "names": ["PostgreSQL", "MySQL", "SQL", "Supabase", "REST APIs"]
     },
     {
       "category": "IoT & Embedded Systems",
       "icon": "memory",
-      "names": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors & Actuators", "OLED/LCD Displays", "Motor Control"]
+      "names": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors & Actuators", "OLED Displays"]
     },
     {
       "category": "Cybersecurity",
       "icon": "security",
-      "names": ["SQL Injection", "XSS", "CSRF", "Command Injection", "Linux Fundamentals", "Network Security"]
-    }
-  ],
-  "education": [
+      "names": ["SQL Injection", "XSS", "CSRF", "Linux Security", "Network Fundamentals"]
+    },
     {
-      "degree": "B.Sc. in Computer Engineering",
-      "short_name": "BUBT",
-      "institution": "Bangladesh University of Business and Technology",
-      "start_date": "2023",
-      "end_date": "Expected 2027",
-      "status": "In Progress",
-      "description": "Studying core computer science and engineering disciplines including Data Structures & Algorithms, Object-Oriented Programming, Database Systems, Computer Networks, and Microprocessors."
+      "category": "Tools & Workflow",
+      "icon": "build",
+      "names": ["Git", "GitHub", "VS Code", "Vercel", "Linux CLI"]
     }
   ],
   "social_links": [
