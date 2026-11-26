@@ -39,7 +39,7 @@
                 originX: x, originY: y,
                 vx: 0, vy: 0,
                 size: randomRange(1, 2.5),
-                color: Math.random() > 0.9 ? ACCENT_COLOR : '#ffffff',
+                color: Math.random() > 0.85 ? (Math.random() > 0.5 ? ACCENT_COLOR : '#818cf8') : 'rgba(255, 255, 255, 0.75)',
             });
         }
 

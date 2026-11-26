@@ -1,0 +1,159 @@
+{
+  "site": {
+    "name": "Md. Sifat",
+    "seo_title": "Md. Sifat — Computer Engineering Student & Developer",
+    "seo_description": "Portfolio of Md. Sifat — Computer Engineering student at BUBT specializing in Software Development, IoT, and Cybersecurity.",
+    "hero_badge": "Available for hire & collaboration",
+    "hero_heading": "Hi, I'm",
+    "hero_heading_highlight": "Md. Sifat",
+    "hero_bio": "Motivated Computer Engineering student with hands-on experience in software development, IoT, and cybersecurity. Passionate about building practical applications that solve real-world problems.",
+    "hero_button_text": "See Resume",
+    "hero_photo_url": "assets/images/myprofile.png",
+    "primary_cta_link": "https://github.com/mdsifat01777-boop",
+    "resume_url": "#resume",
+    "contact_email": "mdsifatmahmud01777@gmail.com",
+    "contact_phone": "+880 1623584110",
+    "contact_address": "Dhaka, Bangladesh",
+    "footer_name": "Sifat",
+    "footer_copyright": "© 2026 Md. Sifat. Built with precision."
+  },
+  "projects": [
+    {
+      "id": "one-stop-service",
+      "title": "University One-Stop Service App",
+      "description": "All-in-one university platform with Blood Donation, Maintenance Reporting, Doctor Availability, Bus Schedule, and University News — improving communication between students and administration.",
+      "tag": "CAPSTONE",
+      "section": "engineering",
+      "link_url": null,
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "school",
+      "gradient": "from-cyan-500/20 via-blue-500/10 to-indigo-500/20",
+      "accent": "#00f0ff",
+      "technologies": ["Web Application", "MySQL", "Authentication", "UI/UX"]
+    },
+    {
+      "id": "iot-rickshaw",
+      "title": "Smart IoT Rickshaw Monitoring",
+      "description": "ESP32-based smart rickshaw prototype with real-time speed monitoring, crash detection, temperature monitoring, OLED display, and mobile connectivity via Blynk IoT.",
+      "tag": "IoT",
+      "section": "engineering",
+      "link_url": null,
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "sensors",
+      "gradient": "from-teal-500/20 via-emerald-500/10 to-cyan-500/20",
+      "accent": "#10b981",
+      "technologies": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors"]
+    },
+    {
+      "id": "blood-donation",
+      "title": "Blood Donation Website",
+      "description": "Web application connecting blood donors with recipients, featuring fast blood-group search, location filtering, and emergency request broadcasting.",
+      "tag": "WEB",
+      "section": "engineering",
+      "link_url": null,
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "favorite",
+      "gradient": "from-rose-500/20 via-red-500/10 to-pink-500/20",
+      "accent": "#f43f5e",
+      "technologies": ["HTML5/CSS3", "JavaScript", "MySQL", "PHP"]
+    },
+    {
+      "id": "portfolio-website",
+      "title": "Personal Portfolio Website",
+      "description": "Ultra-responsive personal portfolio with refractive liquid glassmorphism, interactive particle canvas, dynamic tabs, and seamless navigation.",
+      "tag": "WEB",
+      "section": "engineering",
+      "link_url": "https://www.sifatzayan.me/",
+      "github_url": "https://github.com/mdsifat01777-boop/My-Portfolio",
+      "image_url": null,
+      "icon": "devices",
+      "gradient": "from-violet-500/20 via-purple-500/10 to-indigo-500/20",
+      "accent": "#8b5cf6",
+      "technologies": ["Tailwind CSS", "Glassmorphism", "JavaScript", "Vercel"]
+    },
+    {
+      "id": "open-source",
+      "title": "Open Source Contributions",
+      "description": "Actively contributing to open-source developer tooling, learning modern best practices, and building utilities for developers and peers.",
+      "tag": "COMMUNITY",
+      "section": "community",
+      "link_url": "https://github.com/mdsifat01777-boop",
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "terminal",
+      "gradient": "from-indigo-500/20 via-blue-500/10 to-cyan-500/20",
+      "accent": "#6366f1",
+      "technologies": ["Git", "GitHub", "Collaboration", "Open Source"]
+    },
+    {
+      "id": "student-developer",
+      "title": "Student Developer at BUBT",
+      "description": "Active Computer Engineering student collaborating on academic software initiatives, lab projects, and hardware/software integration prototypes.",
+      "tag": "ACADEMIC",
+      "section": "community",
+      "link_url": null,
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "groups",
+      "gradient": "from-cyan-500/20 via-sky-500/10 to-blue-500/20",
+      "accent": "#0ea5e9",
+      "technologies": ["Computer Engineering", "Peer Collaboration", "Mentorship"]
+    },
+    {
+      "id": "cybersecurity-enthusiast",
+      "title": "Cybersecurity & Ethical Hacking",
+      "description": "Practicing hands-on cybersecurity fundamentals, security vulnerability audits, SQL injection defenses, XSS mitigation, and Linux system security.",
+      "tag": "SECURITY",
+      "section": "community",
+      "link_url": null,
+      "github_url": "https://github.com/mdsifat01777-boop",
+      "image_url": null,
+      "icon": "shield",
+      "gradient": "from-emerald-500/20 via-teal-500/10 to-cyan-500/20",
+      "accent": "#10b981",
+      "technologies": ["Web Security", "OWASP Top 10", "Linux", "Ethical Hacking"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "icon": "code",
+      "names": ["C++", "Java", "Python", "HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "category": "Web Development",
+      "icon": "web",
+      "names": ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Responsive Design", "MySQL"]
+    },
+    {
+      "category": "IoT & Embedded Systems",
+      "icon": "memory",
+      "names": ["ESP32", "Arduino IDE", "Blynk IoT", "Sensors & Actuators", "OLED/LCD Displays", "Motor Control"]
+    },
+    {
+      "category": "Cybersecurity",
+      "icon": "security",
+      "names": ["SQL Injection", "XSS", "CSRF", "Command Injection", "Linux Fundamentals", "Network Security"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Computer Engineering",
+      "short_name": "BUBT",
+      "institution": "Bangladesh University of Business and Technology",
+      "start_date": "2023",
+      "end_date": "Expected 2027",
+      "status": "In Progress",
+      "description": "Studying core computer science and engineering disciplines including Data Structures & Algorithms, Object-Oriented Programming, Database Systems, Computer Networks, and Microprocessors."
+    }
+  ],
+  "social_links": [
+    { "label": "GitHub", "url": "https://github.com/mdsifat01777-boop" },
+    { "label": "Facebook", "url": "https://www.facebook.com/share/1DAqN7Vrz1/" },
+    { "label": "WhatsApp", "url": "https://wa.me/8801623584110" },
+    { "label": "Instagram", "url": "https://www.instagram.com/sifat_zayan?igsh=MWMxcWVhenR3aXhpZA==" }
+  ]
+}
