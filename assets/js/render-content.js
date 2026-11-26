@@ -5,10 +5,10 @@
         return div.innerHTML;
     }
 
-    // Modern clickable developer cards - NO photo preview, pure sleek code card
+    // Modern clickable developer cards - NO photo preview, pure verified GitHub repo cards
     function renderCards(containerId, items) {
         const container = document.getElementById(containerId);
-        if (!container) return;
+        if (!container || !items) return;
 
         container.innerHTML = items.map((p) => {
             const githubUrl = p.github_url || 'https://github.com/mdsifat01777-boop';
@@ -20,15 +20,15 @@
             ).join('');
 
             return `<a href="${escapeHtml(githubUrl)}" target="_blank" rel="noopener noreferrer" 
-                class="group min-w-[85vw] sm:min-w-[380px] max-w-[420px] liquid-glass-refractive liquid-glass-interactive bounce-feedback rounded-3xl p-6 flex flex-col justify-between transition-all duration-300 hover:border-cyan-400/50 hover:shadow-[0_0_35px_rgba(0,240,255,0.18)] cursor-pointer text-left no-underline block" 
+                class="group liquid-glass-refractive liquid-glass-interactive bounce-feedback rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 hover:border-cyan-400/50 hover:shadow-[0_0_35px_rgba(0,240,255,0.18)] cursor-pointer text-left no-underline block" 
                 style="will-change: transform;">
                 
                 <div>
                     <!-- Card Top Header: Repo path + Tag -->
                     <div class="flex items-center justify-between gap-3 mb-4">
                         <div class="flex items-center gap-2 min-w-0">
-                            <i class="fa-brands fa-github text-cyan-400 text-lg group-hover:scale-110 transition-transform"></i>
-                            <span class="font-mono text-xs text-slate-400 group-hover:text-cyan-300 transition-colors truncate">${escapeHtml(p.repo_name || p.title)}</span>
+                            <i class="fa-brands fa-github text-cyan-400 text-xl group-hover:scale-110 transition-transform"></i>
+                            <span class="font-mono text-xs sm:text-sm text-slate-300 group-hover:text-cyan-300 transition-colors truncate font-medium">${escapeHtml(p.repo_name || p.title)}</span>
                         </div>
                         <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold font-mono tracking-wider uppercase bg-cyan-400/10 text-cyan-300 border border-cyan-400/30 shrink-0">
                             ${escapeHtml(p.tag || 'REPO')}
@@ -36,13 +36,13 @@
                     </div>
 
                     <!-- Title -->
-                    <h3 class="font-headline-lg text-lg font-bold text-slate-100 group-hover:text-cyan-300 transition-colors mb-2.5 flex items-center justify-between">
+                    <h3 class="font-headline-lg text-lg sm:text-xl font-bold text-slate-100 group-hover:text-cyan-300 transition-colors mb-2.5 flex items-center justify-between">
                         <span>${escapeHtml(p.title)}</span>
-                        <span class="material-symbols-outlined text-base text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all">north_east</span>
+                        <span class="material-symbols-outlined text-lg text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all">north_east</span>
                     </h3>
 
                     <!-- Description -->
-                    <p class="text-sm text-slate-400 leading-relaxed font-light mb-4 line-clamp-3">
+                    <p class="text-sm text-slate-400 leading-relaxed font-light mb-5">
                         ${escapeHtml(p.description)}
                     </p>
                 </div>
@@ -54,7 +54,7 @@
                     </div>
 
                     <!-- Card Footer: Language indicator + Action Link -->
-                    <div class="pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono text-slate-400">
+                    <div class="pt-3.5 border-t border-white/[0.08] flex items-center justify-between text-xs font-mono text-slate-400">
                         <div class="flex items-center gap-2">
                             <span class="w-2.5 h-2.5 rounded-full" style="background-color: ${escapeHtml(langDotColor)}; box-shadow: 0 0 8px ${escapeHtml(langDotColor)}80;"></span>
                             <span class="text-slate-300 font-medium">${escapeHtml(langName)}</span>
@@ -173,12 +173,7 @@
                 const data = await res.json();
                 if (data) {
                     applySiteContent(data.site);
-
-                    const engineering = (data.projects || []).filter(p => p.section !== 'community');
-                    const community = (data.projects || []).filter(p => p.section === 'community');
-
-                    renderCards('projects-list', engineering);
-                    renderCards('community-list', community);
+                    renderCards('projects-list', data.projects);
                     renderSkills(data.skills);
                     renderMarquee(data.skills);
                     renderHeroSocialIcons(data.social_links);
@@ -186,7 +181,7 @@
                 }
             }
         } catch (err) {
-            console.warn('Using embedded portfolio data due to fetch error', err);
+            console.warn('Portfolio load notice:', err);
         }
     }
 
